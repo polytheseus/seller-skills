@@ -125,7 +125,7 @@ Walk the seller through it in this order:
 
 ## Rules that change the answer (UK)
 
-Tell the seller which applies to them. Point to gov.uk or Citizens Advice
+Tell the seller which applies to them. Point to GOV UK or Citizens Advice
 to check, and don't present this as legal advice.
 
 - **Private sellers** (selling their own unwanted things): they don't have

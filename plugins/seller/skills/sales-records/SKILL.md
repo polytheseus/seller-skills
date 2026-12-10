@@ -22,7 +22,7 @@ The common mix-ups:
 This skill organises the seller's numbers into a clear record and explains
 what HMRC's guidance says, so they can decide (or take it to an
 accountant) with the facts in front of them. **It gives estimates and
-education, not tax advice.** Check figures against gov.uk, and suggest an
+education, not tax advice.** Check figures against GOV UK, and suggest an
 accountant or HMRC for anything unusual.
 
 ## Step 1: Get the facts
@@ -67,17 +67,17 @@ and leave them out of trading income. If a group is unclear, flag it
 ("ask HMRC or an accountant") rather than deciding.
 
 **Valuable personal items:** selling personal possessions can sometimes
-involve Capital Gains Tax: gov.uk says you may have to pay it on a gain
+involve Capital Gains Tax: GOV UK says you may have to pay it on a gain
 when you sell a possession for £6,000 or more (cars and things with a
 limited lifespan are usually exempt). Flag any personal item sold for
 £6,000 or more, or matching sets sold separately, for checking against
-gov.uk's personal possessions guidance.
+HMRC's personal possessions guidance.
 
 ## Step 3: Build the tax-year record
 
 Use the **tax year** (6 April to 5 April), not the platform's calendar
 year. (Records made up to 31 March are fine too: HMRC accepts accounts to
-31 March as if they ran to 5 April. See gov.uk helpsheet HS222.) If the seller only has calendar-year totals, say the figures need
+31 March as if they ran to 5 April. See HMRC helpsheet HS222.) If the seller only has calendar-year totals, say the figures need
 re-cutting by date, and show how (filter the sales export by date).
 
 **Per platform, trading sales only:**
@@ -107,7 +107,7 @@ income for the 2025/26 and 2026/27 tax years. The Autumn Budget
 (28 October 2026) announced a rise to **£3,000 from 6 April 2027** (the
 2027/28 tax year), with the point at which trading income must be
 reported through Self Assessment rising with it. Until the law passes and
-HMRC updates its guidance, call £3,000 "announced", and check gov.uk for
+HMRC updates its guidance, call £3,000 "announced", and check GOV UK for
 the current figure.
 
 Work out which tax year the sales fall in first (6 April to 5 April),
@@ -134,7 +134,7 @@ profit. Work that out before writing the answer and say it the same way
 everywhere (opening line, table and choice). Point out that if
 expenses exceed income, claiming expenses (and a loss) may be better.
 For the actual tax, send them to HMRC's free
-[Self Assessment tax estimator](https://www.gov.uk/self-assessment-tax-calculator)
+Self Assessment tax estimator (on the GOV UK website)
 or HMRC's guidance. Don't calculate a final tax bill as if it
 were certain.
 
@@ -153,14 +153,14 @@ Explain plainly:
 
 If HMRC has written to them (a "nudge" letter), suggest: read what it
 asks, don't ignore it, check the deadline in the letter, and get their
-record (Step 3) together. If they owe tax from earlier years, gov.uk
+record (Step 3) together. If they owe tax from earlier years, GOV UK
 explains how to tell HMRC. Recommend an accountant if the sums are large
 or it goes back several years.
 
 ## Step 6: Dates and what to keep
 
 First work out the **first tax year** in which they needed to register:
-the deadline is 5 October after that tax year ends. Check gov.uk for
+the deadline is 5 October after that tax year ends. Check GOV UK for
 current dates:
 - **2025/26** (6 April 2025 to 5 April 2026): register by **5 October
   2026** if it's the first time; online return and any tax due by
@@ -172,7 +172,7 @@ current dates:
   letter or email then sets a filing date 3 months from the date it was
   sent, but any tax is still due by 31 January. A late-registration
   ("failure to notify") penalty is based on tax left unpaid after
-  31 January, so paying in full by then is the way to avoid one (gov.uk
+  31 January, so paying in full by then is the way to avoid one (GOV UK
   factsheet CCFS11). Don't add penalties beyond that.
 - **Keep records** (sales exports, fee statements, receipts for stock and
   costs, postage) for at least 5 years after the 31 January filing date.
@@ -191,7 +191,7 @@ each item.
    when, and the next step. Plain English, framed as HMRC's guidance.
 5. **Records to keep** and a monthly habit.
 6. **Check before you rely on this**: gaps, assumptions, figures to verify
-   on gov.uk, and "for a tax estimate, try HMRC's Self Assessment estimator on gov.uk or ask
+   on GOV UK, and "for a tax estimate, try HMRC's Self Assessment estimator on the GOV UK website or ask
    an accountant".
 
 ## Quality checklist (run silently before answering)
@@ -202,8 +202,8 @@ each item.
 - [ ] Allowance and expenses are never both deducted.
 - [ ] Every total is recalculated; no invented figures; gaps marked.
 - [ ] The platform report is explained as information, not a tax bill.
-- [ ] Thresholds (£1,000 to 2026/27 and £3,000 announced from 2027/28, 30 sales / €2,000, £6,000) are framed as gov.uk
+- [ ] Thresholds (£1,000 to 2026/27 and £3,000 announced from 2027/28, 30 sales / €2,000, £6,000) are framed as GOV UK
       figures to check.
-- [ ] Clearly an estimate, not tax advice, with gov.uk or an accountant
+- [ ] Clearly an estimate, not tax advice, with GOV UK or an accountant
       named for anything unusual.
 - [ ] No NI numbers, UTRs, bank details or passwords requested.
